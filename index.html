@@ -1,99 +1,126 @@
-<!doctype html>
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Rida Ridati - Interdisciplinary Developer and Designer </title>
-  <script src="https://cdn.tailwindcss.com"></script>
-  <style>
-    ::selection {
-        background-color: #c7deff; /* Set the background color */
-        color: #0e70fa; /* Set the text color */
-    }
-    #wcb.wcb-d #wcb_a {
-        display: none;
-    }
-    #wcb_g {
-        color: #6eaaff !important;
-        border: none !important;
-        padding: 0 !important;
-        background-color: transparent !important;
-        transition: color 100ms;
-    }
-    #wcb_g:hover {
-        color: #fffdf9 !important;
-    }
-
-    @keyframes fadeInUp {
-        0% {
-            transform: translateY(10%);
-            opacity: 0;
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rida Ridati - Interdisciplinary Designer and Developer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Source+Serif+4:ital,opsz,wght@0,8..60,200..900;1,8..60,200..900&display=swap" rel="stylesheet">
+    <style>
+        .inter-600 {
+        font-family: "Inter", sans-serif;
+        font-optical-sizing: auto;
+        font-weight: 600;
+        font-style: normal;
         }
-        100% {
-            transform: translateY(0%);
-            opacity: 1;
+
+        .source-serif-400 {
+        font-family: "Source Serif 4", serif;
+        font-optical-sizing: auto;
+        font-weight: 400;
+        font-style: normal;
         }
-    }
 
-    .fadeInUp-animation {
-        animation: 0.7s fadeInUp;
-    }
+        .source-serif-600 {
+        font-family: "Source Serif 4", serif;
+        font-optical-sizing: auto;
+        font-weight: 600;
+        font-style: normal;
+        }
 
-  </style>
+        ::selection {
+            background-color: #ffeeae; /* Change to your desired background color */
+            color: #000; /* Change to your desired text color */
+        }
+    </style>
+
 </head>
-<body class="bg-[#0e70fa] text-[#fffdf9]">
-    <div class="flex flex-col h-screen">
-        <div class="grid grid-cols-12 gap-4 p-[5rem]">
-            <div class="col-span-12 md:col-span-6 xl:col-span-4 fadeInUp-animation">
-                <p class="leading-tight text-xl subpixel-antialiased font-serif">
-                    Greetings, I'm Rida, an interdisciplinary designer and full-stack developer with a passion for creating meaningful experiences.<br><br>I'm currently busy but for any business enquiries you can send an email.<br>
-                    <br>
-                    The portfolio will be updated in due course.
-                </p>
-                <br>
-                <a class="transition text-xl text-[#fffdf9] underline underline-offset-2 decoration-[#6eaaff] font-sanserif hover:decoration-[#fffdf9]" href="mailto:r.ridati@hotmail.it">
-                    send email
+<body class="bg-[#FEFCF7] text-gray-900">
+    <div id="container" class="container flex flex-col h-screen max-w-lg mx-auto pt-14 px-10 opacity-0 transition-opacity duration-300 ease-in">
+        <head>
+            <h2 class="text-neutral-900 source-serif-600">Rida Ridati</h2>
+            <p class="text-neutral-700 source-serif-400 mb-8">Designer and Developer</p>
+            <p class="text-neutral-700 source-serif-400 mb-2">
+                Hi, I'm an interdisciplinary designer and full-stack developer with a passion for creating meaningful experiences.
+            </p>
+            <div class="text-right space-x-2">
+                <a href="https://www.linkedin.com/in/rida-ridati/" target="_blank" class="text-neutral-900 inter-600 text-sm underline underline-offset-4 decoration-neutral-400 transition hover:decoration-neutral-800">
+                    Linkedin</a> 
+                <a href="mailto:r.ridati@hotmail.it" class="text-neutral-900 inter-600 text-sm underline underline-offset-4 decoration-neutral-400 transition hover:decoration-neutral-800">
+                    Email
                 </a>
-                <br>
-                <a class="transition text-xl text-[#fffdf9] underline underline-offset-2 decoration-[#6eaaff] font-sanserif hover:decoration-[#fffdf9]" href="https://www.linkedin.com/in/rida-ridati/" target="_blank">
-                    linkedin
-                </a>
-                <p class="text-[#6eaaff] text-5xl subpixel-antialiased font-serif mt-[5rem]" id="currentTime">
-                    <!--current time-->
-                </p>
+            </div>      
+        </head>  
+        <hr class="h-px bg-neutral-300 border-0 my-10">
+        <section>
+            <h2 class="text-neutral-900 source-serif-600 mb-8">Work</h2>
+            <div class="space-y-8">
+                <div class="flex">
+                    <div class="flex-auto">
+                        <h2 class="text-neutral-900 source-serif-600">Video Pacini</h2>
+                        <p class="text-neutral-700 source-serif-400">Full stack developer / designer</p>
+                    </div>
+                    <div class="flex-auto text-right">
+                        <p class="text-neutral-700 source-serif-400">2017 - Present</p>
+                    </div>
+                </div>
+                <div class="flex">
+                    <div class="flex-auto">
+                        <h2 class="text-neutral-900 source-serif-600">Freelance Web Designer</h2>
+                        <p class="text-neutral-700 source-serif-400">Full stack developer / designer</p>
+                    </div>
+                    <div class="flex-auto text-right">
+                        <p class="text-neutral-700 source-serif-400">2010 - Present</p>
+                    </div>
+                </div>
+                <div class="flex">
+                    <div class="flex-auto">
+                        <h2 class="text-neutral-900 source-serif-600">Milan Academy of Art</h2>
+                        <p class="text-neutral-700 source-serif-400">Teacher of Figurative Art Workshops</p>
+                    </div>
+                    <div class="flex-auto text-right">
+                        <p class="text-neutral-700 source-serif-400">2019 - Present</p>
+                    </div>
+                </div>
             </div>
-        </div>
-        <footer class="flex justify-end items-end flex-grow">
-            <a class="p-5 transition text-[#6eaaff] font-serif hover:text-[#fffdf9]" href="https://www.websitecarbon.com/website/rridati-github-io/" target="_blank">
+        </section>
+        <hr class="h-px bg-neutral-300 border-0 my-10">
+        <section>
+            <h2 class="text-neutral-900 source-serif-600 mb-8">Recent public projects</h2>
+            <div class="space-y-8">
+                <div>
+                    <a href="https://rridati.github.io/versestocontemplate/" target="_blank">
+                        <div class="flex border border-neutral-300 rounded-lg py-3 px-4 transition hover:bg-[#F8F4EC]">
+                            <div class="flex-auto">
+                                <p class="text-neutral-900 source-serif-600">Verses to Contemplate</p>
+                                <p class="text-neutral-700 source-serif-400">Simple page to meditate on a random passage</p>
+                            </div>
+                            <div class="flex-auto text-right text-neutral-700 self-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="size-5 ms-auto">
+                                    <path fill-rule="evenodd" d="M5.22 14.78a.75.75 0 0 0 1.06 0l7.22-7.22v5.69a.75.75 0 0 0 1.5 0v-7.5a.75.75 0 0 0-.75-.75h-7.5a.75.75 0 0 0 0 1.5h5.69l-7.22 7.22a.75.75 0 0 0 0 1.06Z" clip-rule="evenodd" />
+                                </svg>     
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+        <footer class="flex justify-between items-end flex-grow pb-4">
+            <p class="text-neutral-400 inter-400 text-xs">&copy 2025 Rida Ridati</p>
+            <a class="text-neutral-400 inter-400 text-xs transition hover:text-neutral-700" href="https://www.websitecarbon.com/website/rridati-github-io/" target="_blank">
                 0.09g
             </a>
         </footer>
     </div>
     <script>
-        // Function to update the current time in the span element
-        function updateCurrentTime() {
-            // Create a new Date object
-            var now = new Date();
-
-            // Get the current hour, minute, and second
-            var hour = now.getHours();
-            var minute = now.getMinutes();
-            var second = now.getSeconds();
-
-            // Format the time as HH:MM:SS
-            var currentTimeString = `${hour.toString().padStart(2, '0')}:${minute.toString().padStart(2, '0')}:${second.toString().padStart(2, '0')}`;
-
-            // Get the span element by its id
-            var currentTimeSpan = document.getElementById("currentTime");
-
-            // Update the content of the span element with the current time
-            currentTimeSpan.textContent = currentTimeString;
-        }
-
-        // Call the updateCurrentTime function initially to display the current time
-        updateCurrentTime();
-        // Update the current time every second
-        setInterval(updateCurrentTime, 1000);
+          window.addEventListener("DOMContentLoaded", () => {
+            setTimeout(() => {
+                document.getElementById("container").classList.remove("opacity-0");
+                document.getElementById("container").classList.add("opacity-100");
+            }, 10);
+        });
     </script>
 </body>
 </html>
