@@ -7,13 +7,20 @@
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Source+Serif+4:ital,opsz,wght@0,8..60,200..900;1,8..60,200..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Source+Serif+4:ital,opsz,wght@0,8..60,200..900;1,8..60,200..900&display=swap" rel="stylesheet">
     <style>
         .inter-600 {
         font-family: "Inter", sans-serif;
         font-optical-sizing: auto;
         font-weight: 600;
         font-style: normal;
+        }
+
+        .source-serif-300 {
+            font-family: "Source Serif 4", serif;
+            font-optical-sizing: auto;
+            font-weight: 300;
+            font-style: normal;
         }
 
         .source-serif-400 {
@@ -30,6 +37,24 @@
         font-style: normal;
         }
 
+        .ibm-plex-mono-regular {
+          font-family: "IBM Plex Mono", monospace;
+          font-weight: 400;
+          font-style: normal;
+        }
+
+        .ibm-plex-mono-medium {
+          font-family: "IBM Plex Mono", monospace;
+          font-weight: 500;
+          font-style: normal;
+        }
+
+        .ibm-plex-mono-semibold {
+          font-family: "IBM Plex Mono", monospace;
+          font-weight: 600;
+          font-style: normal;
+        }
+
         ::selection {
             background-color: #ffeeae; /* Change to your desired background color */
             color: #000; /* Change to your desired text color */
@@ -38,11 +63,11 @@
 
 </head>
 <body class="bg-[#FEFCF7] dark:bg-neutral-950">
-    <div id="container" class="container flex flex-col h-screen max-w-lg mx-auto pt-14 px-10 opacity-0 transition-opacity duration-300 ease-in">
+    <div id="container" class="container flex flex-col h-screen max-w-xl mx-auto pt-14 px-10 opacity-0 transition-opacity duration-300 ease-in">
         <head>
-            <h2 class="text-neutral-900 dark:text-neutral-100 source-serif-600">Rida Ridati</h2>
-            <p class="text-neutral-700 dark:text-neutral-300 source-serif-400 mb-8">Designer and Developer</p>
-            <p class="text-neutral-700 dark:text-neutral-300 source-serif-400 mb-2">
+            <h2 class="text-neutral-900 dark:text-neutral-100 ibm-plex-mono-medium text-sm">RIDA RIDATI</h2>
+            <p class="text-neutral-900 dark:text-neutral-300 source-serif-400 mb-8">Designer and Developer</p>
+            <p class="text-neutral-800 dark:text-neutral-300 source-serif-400 mb-2">
                 Hi, I'm an interdisciplinary designer and full-stack developer with a passion for creating meaningful experiences.
             </p>
             <div class="text-right space-x-2">
@@ -55,47 +80,47 @@
         </head>
         <hr class="border-bg-neutral-200 dark:opacity-10 my-10">
         <section>
-            <h2 class="text-neutral-900 source-serif-600 mb-8 dark:text-neutral-100">Current work</h2>
+            <h2 class="text-neutral-900 ibm-plex-mono-medium text-sm mb-8 dark:text-neutral-100">CURRENT WORK</h2>
             <div class="space-y-8">
                 <div class="flex">
                     <div class="flex-auto">
-                        <h2 class="text-neutral-900 source-serif-600 dark:text-neutral-100">Video Pacini</h2>
-                        <p class="text-neutral-700 source-serif-400 dark:text-neutral-300">Developer / Designer</p>
+                        <h2 class="text-neutral-900 source-serif-400 dark:text-neutral-100">Video Pacini</h2>
+                        <p class="text-neutral-900 source-serif-400 dark:text-neutral-300">Developer / Designer</p>
                     </div>
                     <div class="flex-auto text-right">
-                        <p class="text-neutral-700 source-serif-400 dark:text-neutral-300">2017 - Present</p>
+                        <p class="text-neutral-500 source-serif-400 dark:text-neutral-300">2017 - Present</p>
                     </div>
                 </div>
                 <div class="flex">
                     <div class="flex-auto">
-                        <h2 class="text-neutral-900 source-serif-600 dark:text-neutral-100">Freelance Web Designer</h2>
-                        <p class="text-neutral-700 source-serif-400 dark:text-neutral-300">Developer / Designer</p>
+                        <h2 class="text-neutral-900 source-serif-400 dark:text-neutral-100">Freelance Web Designer</h2>
+                        <p class="text-neutral-900 source-serif-400 dark:text-neutral-300">Developer / Designer</p>
                     </div>
                     <div class="flex-auto text-right">
-                        <p class="text-neutral-700 source-serif-400 dark:text-neutral-300">2010 - Present</p>
+                        <p class="text-neutral-500 source-serif-400 dark:text-neutral-300">2010 - Present</p>
                     </div>
                 </div>
                 <div class="flex">
                     <div class="flex-auto">
-                        <h2 class="text-neutral-900 source-serif-600 dark:text-neutral-100">Milan Academy of Art</h2>
-                        <p class="text-neutral-700 source-serif-400 dark:text-neutral-300">Workshop teacher</p>
+                        <h2 class="text-neutral-900 source-serif-400 dark:text-neutral-100">Milan Academy of Art</h2>
+                        <p class="text-neutral-900 source-serif-400 dark:text-neutral-300">Workshop teacher</p>
                     </div>
                     <div class="flex-auto text-right">
-                        <p class="text-neutral-700 source-serif-400 dark:text-neutral-300">2019 - Present</p>
+                        <p class="text-neutral-500 source-serif-400 dark:text-neutral-300">2019 - Present</p>
                     </div>
                 </div>
             </div>
         </section>      
         <hr class="border-bg-neutral-200 dark:opacity-10 my-10">
         <section>
-            <h2 class="text-neutral-900 source-serif-600 mb-8 dark:text-neutral-100">Recent public projects</h2>
+            <h2 class="text-neutral-900 ibm-plex-mono-medium text-sm mb-8 dark:text-neutral-100">RECENT PROJECTS</h2>
             <div class="space-y-8">
                 <div>
                     <a href="https://rridati.github.io/versestocontemplate/" target="_blank">
                         <div class="flex border border-neutral-200 rounded-lg py-3 px-4 transition hover:bg-[#F8F4EC] dark:border-neutral-800 dark:hover:bg-neutral-900">
                             <div class="flex-auto">
-                                <p class="text-neutral-900 source-serif-600 dark:text-neutral-100">Verses to Contemplate</p>
-                                <p class="text-neutral-700 source-serif-400 dark:text-neutral-300">Simple page to meditate on a random passage</p>
+                                <p class="text-neutral-900 source-serif-400 dark:text-neutral-100">Verses to Contemplate</p>
+                                <p class="text-neutral-900 source-serif-400 dark:text-neutral-300">Simple page to meditate on a random passage</p>
                             </div>
                             <div class="flex-auto text-right text-neutral-700 self-center">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="size-5 ms-auto">
@@ -108,8 +133,8 @@
             </div>
         </section>
         <footer class="flex justify-between items-end flex-grow pb-4 mt-14">
-            <p class="text-neutral-800 inter-400 text-xs">&copy 2025 Rida Ridati</p>
-            <a class="text-neutral-800 inter-400 text-xs transition hover:text-neutral-700" href="https://www.websitecarbon.com/website/rridati-github-io/" target="_blank">
+            <p class="text-neutral-400 source-serif-300 text-xs">&copy 2025 Rida Ridati</p>
+            <a class="text-neutral-400 source-serif-300 text-xs transition hover:text-neutral-700" href="https://www.websitecarbon.com/website/rridati-github-io/" target="_blank">
                 0.09g
             </a>
         </footer>
