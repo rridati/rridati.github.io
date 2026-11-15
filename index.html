@@ -1,158 +1,144 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Rida Ridati - Interdisciplinary Designer and Developer</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Source+Serif+4:ital,opsz,wght@0,8..60,200..900;1,8..60,200..900&display=swap" rel="stylesheet">
-    <style>
-        .inter-600 {
-        font-family: "Inter", sans-serif;
-        font-optical-sizing: auto;
-        font-weight: 600;
-        font-style: normal;
-        }
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rida Ridati — Designer and Developer</title>
 
-        .source-serif-300 {
-            font-family: "Source Serif 4", serif;
-            font-optical-sizing: auto;
-            font-weight: 300;
-            font-style: normal;
-        }
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=JetBrains+Mono:ital,wght@0,400;1,400&family=Pixelify+Sans:wght@500;600&display=swap"
+    rel="stylesheet"
+  />
 
-        .source-serif-400 {
-        font-family: "Source Serif 4", serif;
-        font-optical-sizing: auto;
-        font-weight: 400;
-        font-style: normal;
-        }
+  <style>
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
 
-        .source-serif-500 {
-            font-family: "Source Serif 4", serif;
-            font-optical-sizing: auto;
-            font-weight: 500;
-            font-style: normal;
-        }
+    body {
+      background: #fdfdfd;
+      padding: 88px 108px;
+      -webkit-font-smoothing: antialiased;
+    }
 
-        .source-serif-600 {
-        font-family: "Source Serif 4", serif;
-        font-optical-sizing: auto;
-        font-weight: 600;
-        font-style: normal;
-        }
+    .card {
+      max-width: 560px;
+    }
 
-        .ibm-plex-mono-regular {
-          font-family: "IBM Plex Mono", monospace;
-          font-weight: 400;
-          font-style: normal;
-        }
+    .header {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      padding-left: 6px;
+    }
 
-        .ibm-plex-mono-medium {
-          font-family: "IBM Plex Mono", monospace;
-          font-weight: 550;
-          font-style: normal;
-        }
+    .avatar {
+      height: 48px;
+      width: auto;
+      flex-shrink: 0;
+      image-rendering: pixelated;
+    }
 
-        .ibm-plex-mono-semibold {
-          font-family: "IBM Plex Mono", monospace;
-          font-weight: 600;
-          font-style: normal;
-        }
+    .name {
+      font-family: "Pixelify Sans", sans-serif;
+      font-weight: 600;
+      font-size: 13px;
+      line-height: 1.2;
+      color: #111111;
+    }
 
-        ::selection {
-            background-color: #ffeeae; /* Change to your desired background color */
-            color: #000; /* Change to your desired text color */
-        }
-    </style>
+    .subtitle {
+      font-family: "JetBrains Mono", monospace;
+      font-style: italic;
+      font-weight: 400;
+      font-size: 12px;
+      line-height: 1.4;
+      color: #424242;
+    }
 
+    .bio {
+      margin-top: 20px;
+      font-family: "JetBrains Mono", monospace;
+      font-weight: 400;
+      font-size: 12px;
+      line-height: 1.4;
+      color: #424242;
+    }
+
+    .links {
+      margin-top: 14px;
+      display: flex;
+      justify-content: flex-end;
+      gap: 12px;
+    }
+
+    .links a {
+      display: inline-flex;
+      align-items: center;
+      gap: 3px;
+      font-family: "Inter", sans-serif;
+      font-weight: 500;
+      font-size: 13px;
+      line-height: 1.3;
+      color: #4161ff;
+      text-decoration: none;
+      border-bottom: 1px solid rgba(65, 97, 255, 0.35);
+      transition: border-color 0.15s ease;
+    }
+
+    .links a:hover,
+    .links a:focus-visible {
+      border-bottom-color: #4161ff;
+    }
+
+    .links svg {
+      width: 12px;
+      height: 12px;
+      margin-bottom: 3px;
+    }
+
+    @media (max-width: 720px) {
+      body {
+        padding: 48px 24px;
+      }
+    }
+  </style>
 </head>
-<body class="bg-[#FEFCF7] dark:bg-neutral-950">
-    <div id="container" class="container flex flex-col h-screen max-w-xl mx-auto pt-14 px-10 opacity-0 transition-opacity duration-300 ease-in">
-        <head>
-            <h2 class="text-neutral-900 dark:text-neutral-100 ibm-plex-mono-medium text-sm">RIDA RIDATI</h2>
-            <p class="text-neutral-900 dark:text-neutral-300 source-serif-400 mb-8">Designer and Developer</p>
-            <p class="text-neutral-800 dark:text-neutral-300 source-serif-400 mb-2">
-                Hi, I'm an interdisciplinary designer and full-stack developer with a passion for creating meaningful experiences.
-            </p>
-            <div class="text-right space-x-2">
-                <a href="https://www.linkedin.com/in/rida-ridati/" target="_blank" class="text-neutral-900 dark:text-neutral-100 inter-600 text-sm underline underline-offset-4 decoration-neutral-400 dark:decoration-neutral-600 transition hover:decoration-neutral-800 dark:hover:decoration-neutral-300">
-                    Linkedin</a> 
-                <a href="mailto:r.ridati@hotmail.it" class="text-neutral-900 dark:text-neutral-100 inter-600 text-sm underline underline-offset-4 decoration-neutral-400 dark:decoration-neutral-600 transition hover:decoration-neutral-800 dark:hover:decoration-neutral-300">
-                    Email
-                </a>
-            </div>      
-        </head>
-        <hr class="border-bg-neutral-200 dark:opacity-10 my-10">
-        <section>
-            <h2 class="text-neutral-900 ibm-plex-mono-medium text-sm mb-8 dark:text-neutral-100">CURRENT WORK</h2>
-            <div class="space-y-8">
-                <div class="flex">
-                    <div class="flex-auto">
-                        <h2 class="text-neutral-900 source-serif-500 dark:text-neutral-100">Video Pacini</h2>
-                        <p class="text-neutral-900 source-serif-400 dark:text-neutral-300">Developer / Designer</p>
-                    </div>
-                    <div class="flex-auto text-right">
-                        <p class="text-neutral-500 source-serif-400 dark:text-neutral-300">2017 - Present</p>
-                    </div>
-                </div>
-                <div class="flex">
-                    <div class="flex-auto">
-                        <h2 class="text-neutral-900 source-serif-500 dark:text-neutral-100">Freelance Web Designer</h2>
-                        <p class="text-neutral-900 source-serif-400 dark:text-neutral-300">Developer / Designer</p>
-                    </div>
-                    <div class="flex-auto text-right">
-                        <p class="text-neutral-500 source-serif-400 dark:text-neutral-300">2010 - Present</p>
-                    </div>
-                </div>
-                <div class="flex">
-                    <div class="flex-auto">
-                        <h2 class="text-neutral-900 source-serif-500 dark:text-neutral-100">Milan Academy of Art</h2>
-                        <p class="text-neutral-900 source-serif-400 dark:text-neutral-300">Workshop teacher</p>
-                    </div>
-                    <div class="flex-auto text-right">
-                        <p class="text-neutral-500 source-serif-400 dark:text-neutral-300">2019 - Present</p>
-                    </div>
-                </div>
-            </div>
-        </section>      
-        <hr class="border-bg-neutral-200 dark:opacity-10 my-10">
-        <section>
-            <h2 class="text-neutral-900 ibm-plex-mono-medium text-sm mb-8 dark:text-neutral-100">RECENT PROJECTS</h2>
-            <div class="space-y-8">
-                <div>
-                    <a href="https://rridati.github.io/versestocontemplate/" target="_blank">
-                        <div class="flex border border-neutral-200 rounded-lg py-3 px-4 transition hover:bg-[#F8F4EC] dark:border-neutral-800 dark:hover:bg-neutral-900">
-                            <div class="flex-auto">
-                                <p class="text-neutral-900 source-serif-500 dark:text-neutral-100">Verses to Contemplate</p>
-                                <p class="text-neutral-900 source-serif-400 dark:text-neutral-300">Simple page to meditate on a random passage</p>
-                            </div>
-                            <div class="flex-auto text-right text-neutral-700 self-center">
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="size-5 ms-auto">
-                                    <path fill-rule="evenodd" d="M5.22 14.78a.75.75 0 0 0 1.06 0l7.22-7.22v5.69a.75.75 0 0 0 1.5 0v-7.5a.75.75 0 0 0-.75-.75h-7.5a.75.75 0 0 0 0 1.5h5.69l-7.22 7.22a.75.75 0 0 0 0 1.06Z" clip-rule="evenodd" />
-                                </svg>     
-                            </div>
-                        </div>
-                    </a>
-                </div>
-            </div>
-        </section>
-        <footer class="flex justify-between items-end flex-grow pb-4 mt-14">
-            <p class="text-neutral-400 source-serif-300 text-xs">&copy 2025 Rida Ridati</p>
-            <a class="text-neutral-400 source-serif-300 text-xs transition hover:text-neutral-700" href="https://www.websitecarbon.com/website/rridati-github-io/" target="_blank">
-                0.09g
-            </a>
-        </footer>
-    </div>
-    <script>
-          window.addEventListener("DOMContentLoaded", () => {
-            setTimeout(() => {
-                document.getElementById("container").classList.remove("opacity-0");
-                document.getElementById("container").classList.add("opacity-100");
-            }, 10);
-        });
-    </script>
+<body>
+  <main class="card">
+    <header class="header">
+        <img class="avatar" src="src/img/computer.png" alt="" height="48" />
+      <div>
+        <h1 class="name">Rida Ridati</h1>
+        <p class="subtitle">Designer and Developer</p>
+      </div>
+    </header>
+
+    <p class="bio">
+      Hi, I'm an interdisciplinary designer and full-stack developer with a
+      passion for creating meaningful experiences.
+    </p>
+
+    <nav class="links">
+      <a href="https://www.linkedin.com/in/rida-ridati" target="_blank" rel="noopener noreferrer">
+        Linkedin
+        <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M2.5 9.5 9.5 2.5M4 2.5h5.5V8" />
+        </svg>
+      </a>
+      <a href="mailto:r.ridati@hotmail.it">
+        Email
+        <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M2.5 9.5 9.5 2.5M4 2.5h5.5V8" />
+        </svg>
+      </a>
+    </nav>
+  </main>
 </body>
 </html>
