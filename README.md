@@ -1,3 +1,1 @@
-Super plane portfolio
-
-HTML/Tailwindcss/Javascript
+Simple and plain portfolio
